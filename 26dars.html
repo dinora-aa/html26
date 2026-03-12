@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="otiw()">saytga otiw</button>
+     <button  onclick="yangilaw()">sahifani yangilaw</button>
+    <button onclick="ortga()" >ortga</button>
+    <button onclick="oldinga()" >oldinga</button>
+    <button onclick="saqlaw()" >xotiraga saqlaw</button>
+     <button onclick="korsatiw()" >xotiradan korsatiw</button>
+      <button onclick="tozalaw()" >xotirani tozalaw</button>
+
+      <script>
+        function otiw(){
+            location.href = "www.google.com"
+        }
+        function yangilaw(){
+         location.reload()
+        }
+        function ortga(){
+            history.back()
+        }
+        function oldinga(){
+            history.forward()
+        }
+        function saqlaw(){
+            localStorage.setItem('name','dinora')
+        }
+        function korsatiw(){
+            localStorage.getItem('name','dinora')
+        }
+        function tozalaw(){
+            localStorage.clear('name','dinora')
+        }
+      </script>
+</body>
+</html>
